@@ -1,0 +1,2 @@
+algorithm,transactions,products,min_support,min_confidence,max_len,frequent_itemsets,rules,positive_rules,execution_time_sec,rules_time_sec,total_time_sec,memory_before_mb,memory_after_mb,memory_difference_mb
+Apriori,19773,3803,0.02,0.3,3,395,169,169,0.9829035999719054,0.002848499920219183,0.9857520998921245,90.6328125,111.0078125,20.375

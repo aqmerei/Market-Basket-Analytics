@@ -1,0 +1,7 @@
+operation,before,removed,after
+Remove duplicates,541909,5268,536641
+Remove cancelled transactions,536641,9251,527390
+Remove invalid quantities,527390,1336,526054
+Remove invalid prices,526054,1176,524878
+Remove missing descriptions,524878,0,524878
+Remove service entries,524878,2310,522568

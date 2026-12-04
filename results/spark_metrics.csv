@@ -1,0 +1,2 @@
+algorithm,transactions,min_support,min_confidence,max_len_filter,all_itemsets,all_rules,frequent_itemsets,rules,positive_rules,startup_time_sec,execution_time_sec,rules_time_sec,total_time_sec
+Spark FP-Growth,19773,0.02,0.3,3,395,162,395,162,162,14.529915099963546,12.945191700011492,0.5196673000464216,13.464859000057913

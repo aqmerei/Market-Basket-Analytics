@@ -1,0 +1,3 @@
+comparison,apriori_rules,compared_rules,same_rules,same_metrics
+Apriori vs FP-Growth,169,169,True,True
+Apriori vs Spark FP-Growth,162,162,True,True

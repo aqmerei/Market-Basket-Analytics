@@ -1,0 +1,2 @@
+algorithm,transactions,products,min_support,min_confidence,max_len,frequent_itemsets,rules,positive_rules,execution_time_sec,rules_time_sec,total_time_sec,memory_before_mb,memory_after_mb,memory_difference_mb
+FP-Growth,19773,3803,0.02,0.3,3,395,169,169,26.023293300066143,0.0028089999686926603,26.026102300034836,90.3125,175.5,85.1875
